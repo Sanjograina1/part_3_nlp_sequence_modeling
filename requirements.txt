@@ -1,3 +1,5 @@
+Please use Virtual environment with each of the part to avoid library conflicts.
+
 pandas
 numpy
 scikit-learn
